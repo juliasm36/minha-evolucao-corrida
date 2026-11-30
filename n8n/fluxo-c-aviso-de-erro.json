@@ -1,0 +1,67 @@
+{
+  "name": "Fluxo C - Aviso de erro",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "0e0d787c-05cf-49cd-b0c8-ae754b86d15d",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "sendTo": "SEU_EMAIL",
+        "subject": "=Erro no {{ $json.workflow.name }}",
+        "emailType": "text",
+        "message": "=Erro na automação\n\nFluxo: {{ $json.workflow.name }}\nOnde parou: {{ $json.execution.lastNodeExecuted }}\nErro: {{ $json.execution.error.message }}\n\nVer a execução: {{ $json.execution.url }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "6ef52fa2-f1d8-4d8c-8940-3d5d951e3e8c",
+      "name": "Avisar erro por e-mail",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "CONFIGURE_NO_N8N",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Avisar erro por e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "a32c52c7-c805-4c48-b31c-8e1071fbde8c",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": [],
+  "id": "u9IN5fvgyBduq52u",
+  "tags": []
+}
