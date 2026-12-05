@@ -27,7 +27,9 @@
 
 ## Veja funcionando
 
-<!-- VIDEO: no GitHub, clique no lápis para editar este arquivo, apague esta linha e arraste o arquivo minha-evolucao-na-corrida.mp4 para cá. O GitHub gera o link do vídeo sozinho. -->
+
+https://github.com/user-attachments/assets/e2909740-09d1-4cd4-81a8-c7c245fd2d64
+
 
 Em 1min30: o aluno registra o treino, o treinador recebe o alerta de dor, a IA interpreta um treino novo, o treinador aprova pelo Telegram e o resumo da semana chega no domingo.
 
