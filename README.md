@@ -39,10 +39,10 @@ Para decidir a evolução de cada aluno, ele precisa saber **como o aluno sentiu
 
 ## A solução
 
-Depois de cada aula, o aluno responde um formulário curto (menos de 1 minuto): qual foi o treino, se completou, o esforço, **o que influenciou o rendimento**, se teve dor e quanto correu sem parar.
+Depois de cada aula, o aluno responde um formulário curto (menos de 1 minuto): qual foi o treino, se completou, o esforço, o que influenciou o rendimento, se teve dor e quanto correu sem parar.
 
-- **O treinador** vê os registros organizados por aluno, recebe um **alerta na hora** quando alguém relata dor moderada ou forte, aprova pelo celular os **treinos novos** que os alunos descrevem e, toda semana, recebe um **resumo** com uma linha por aluno explicando como foi a semana e por quê.
-- **O aluno** recebe uma mensagem semanal reconhecendo a constância e os **recordes**. Nesta versão, ela chega ao treinador pronta para encaminhar.
+- **O treinador** vê os registros organizados por aluno, recebe um alerta na hora quando alguém relata dor moderada ou forte, aprova pelo celular os treinos novos que os alunos descrevem e, toda semana, recebe um resumo com uma linha por aluno explicando como foi a semana e por quê.
+- **O aluno** recebe uma mensagem semanal reconhecendo a constância e os recordes. Nesta versão, ela chega ao treinador pronta para encaminhar.
 
 O sistema não avalia se o treino foi adequado: **quem interpreta e decide é o treinador**.
 
@@ -61,7 +61,7 @@ O sistema não avalia se o treino foi adequado: **quem interpreta e decide é o 
    > *Bia: 3 aulas, completou todas. No treino de 6 min o esforço foi 4; ela marcou que já se acostumou com o treino.*
    >
    > *Léo: 2 aulas. No intervalado de 5 + 1 min, esforço 7; marcou que estava cansado.*
-7. **O treinador decide** o que fazer com cada um. A Bia pode estar pronta para aumentar, ou o treino pode ter sido leve de propósito: ele é quem sabe.
+7. O treinador decide o que fazer com cada um. A Bia pode estar pronta para aumentar, ou o treino pode ter sido leve de propósito: ele é quem sabe.
 
 ```mermaid
 flowchart LR
@@ -85,7 +85,7 @@ flowchart LR
 - **Escrever a mensagem semanal dos alunos**, reconhecendo a constância e os recordes.
 - **Guiar agentes de código:** o `AGENTS.md` e as skills deste repositório descrevem as regras do projeto no formato do curso, para que um agente de código, como o Antigravity, trabalhe dentro delas.
 
-Os prompts seguem o método **GCCD** (objetivo, contexto, restrições e critério de pronto) e foram testados no Google AI Studio antes de entrar na automação, e de novo dentro do n8n. Os avisos dependem só de fatos (dor e recorde), calculados sem IA, e a regra que evita treinos duplicados também não depende da IA.
+Os prompts seguem o método GCCD (objetivo, contexto, restrições e critério de pronto) e foram testados no Google AI Studio antes de entrar na automação, e de novo dentro do n8n. Os avisos dependem só de fatos (dor e recorde), calculados sem IA, e a regra que evita treinos duplicados também não depende da IA.
 
 ## Tecnologias
 
